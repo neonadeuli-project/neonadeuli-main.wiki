@@ -1,3 +1,3 @@
-아지트 
+Neonadeuli Wiki
 
-@ 2024 
+Copyright 2024. 너나들이 All rights reserved.
